@@ -1,7 +1,7 @@
 This is not necessary to do, the default drawables that come with the library should be enough for most. However, if you have a solid understanding of OpenGL here is how you make a custom drawable.
 
 ```rust
-use lumenpyx::Drawable;
+use lumenpyx::drawable_object::Drawable;
 use lumenpyx::LumenpyxProgram;
 use glium::framebuffer::SimpleFrameBuffer;
 use glium::uniform;
@@ -12,9 +12,9 @@ use lumenpyx::Vertex;
 // put your glsl shader in a file and reference it here
 // if you don't do this the shader won't be including in the binary and it will panic
 const GENERATE_CIRCLE_VERTEX_SHADER_SRC: &str =
-    include_str!(r"examples\shaders\ahr_shaders\circle_ahr_shader.vert");
+    include_str!(r"..\shaders\primitives\circle_ahr_shader.vert");
 const GENERATE_CIRCLE_FRAGMENT_SHADER_SRC: &str =
-    include_str!(r"examples\shaders\ahr_shaders\circle_ahr_shader.frag");
+    include_str!(r"..\shaders\primitives\circle_ahr_shader.frag");
 
 
 pub struct Circle {
