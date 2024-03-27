@@ -1,5 +1,7 @@
 ```rust
 use lumenpyx::{lights::LightDrawable, winit::event, *};
+use lumenpyx::drawable_object::Drawable;
+use lumenpyx::primitives::{Sprite, Normal};
 
 fn main() {
     // setup your program at any resolution you would like
