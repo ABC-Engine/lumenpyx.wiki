@@ -1,6 +1,7 @@
 * [Getting Started][home]
   * [Rendering a Sprite][renderingasprite]
 * [Common Problems and Their Solutions][commonproblemsandsolutions]
+  * [Lines in Reflections][
 * [Technical documentation][techdocs]
 * [Creating Custom Renderables][customrenderables]
   * [Creating Custom Drawable Objects][customdrawableobjects]
@@ -13,3 +14,4 @@
 [customlights]: https://github.com/ABC-Engine/lumenpyx/wiki/Creating-Custom-Lights
 [customrenderables]: https://github.com/ABC-Engine/lumenpyx/wiki/Creating-Custom-Renderables
 [renderingasprite]: https://github.com/ABC-Engine/lumenpyx/wiki/Rendering-a-Sprite
+[linesinreflections]: https://github.com/ABC-Engine/lumenpyx/wiki/Lines-in-reflections
