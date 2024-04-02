@@ -1,4 +1,5 @@
 * [Getting Started][home]
+  * [Making Sprites][makingsprites]
   * [Rendering a Sprite][renderingasprite]
 * [Common Problems and Their Solutions][commonproblemsandsolutions]
   * [Lines in Reflections][linesinreflections]
@@ -17,3 +18,4 @@
 [renderingasprite]: https://github.com/ABC-Engine/lumenpyx/wiki/Rendering-a-Sprite
 [linesinreflections]: https://github.com/ABC-Engine/lumenpyx/wiki/Lines-in-reflections
 [shadowsystem]: https://github.com/ABC-Engine/lumenpyx/wiki/The-shadows-system
+[makingsprites]: https://github.com/ABC-Engine/lumenpyx/wiki/Making-Sprites
