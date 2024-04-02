@@ -1,7 +1,7 @@
 * [Getting Started][home]
   * [Rendering a Sprite][renderingasprite]
 * [Common Problems and Their Solutions][commonproblemsandsolutions]
-  * [Lines in Reflections][
+  * [Lines in Reflections][linesinreflections]
 * [Technical documentation][techdocs]
 * [Creating Custom Renderables][customrenderables]
   * [Creating Custom Drawable Objects][customdrawableobjects]
